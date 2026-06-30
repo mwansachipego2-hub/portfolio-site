@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Portfolio Website",
+    "price": "React + Tailwind",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    "description": "A responsive personal portfolio showcasing my web development projects."
+  },
+  {
+    "name": "Crypto Dashboard",
+    "price": "React + Binance API",
+    "image": "https://images.unsplash.com/photo-1621417208784-9c5f2f3a3b9d",
+    "description": "A dashboard that tracks live crypto prices and integrates with Binance."
+  },
+  {
+    "name": "Poultry Farm Calculator",
+    "price": "JavaScript + Charts",
+    "image": "https://images.unsplash.com/photo-1602526216030-1e3f3a9f7a9f",
+    "description": "A budgeting tool to calculate profits and costs for poultry farming."
+  },
+  {
+    "name": "AI Website Builder",
+    "price": "Next.js + AI APIs",
+    "image": "https://images.unsplash.com/photo-1581090700227-4c4f4f4f4f4f",
+    "description": "An AI-powered tool that generates websites from text prompts."
+  },
+  {
+    "name": "Networking Guide",
+    "price": "Markdown + Docs",
+    "image": "https://images.unsplash.com/photo-1581091012184-5c4f4f4f4f4f",
+    "description": "A beginner-friendly guide to routers, MiFi devices, and SIM-based internet setups."
+  }
+]
